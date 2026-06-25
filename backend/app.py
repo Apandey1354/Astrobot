@@ -13,6 +13,7 @@ else:
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all routes
 
+
 # Setup GPIO pins
 GPIO.setmode(GPIO.BCM)
 GPIO.setup(18, GPIO.OUT)  # Example GPIO pin
