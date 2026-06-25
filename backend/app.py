@@ -2,6 +2,7 @@ from flask import Flask, request
 from flask_cors import CORS
 import os
 
+
 # Check if running on macOS
 if os.uname().sysname == 'Darwin':  # macOS
     from mock_gpio import GPIO
